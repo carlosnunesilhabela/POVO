@@ -1,0 +1,18 @@
+# Ambiente
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Dados locais (gerados em runtime, sincronizados pela branch dados)
+data/
+*.rar
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+.claude/

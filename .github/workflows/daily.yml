@@ -1,0 +1,113 @@
+name: P.O.V.O. — Pipeline diario multi-cidade
+
+on:
+  # Roda automaticamente em dias uteis as 19h BRT (22h UTC)
+  schedule:
+    - cron: '0 22 * * 1-5'
+
+  # Permite rodar manualmente
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: 'Processar ultimos N dias'
+        required: false
+        default: '7'
+      edicao:
+        description: 'Edicao especifica (ex: 1790)'
+        required: false
+        default: ''
+      cidade:
+        description: 'Cidade especifica (slug). Vazio = todas as ativas'
+        required: false
+        default: ''
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Executar pipeline (Ilhabela - default)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          ARGS="--dias ${{ github.event.inputs.dias || '3' }}"
+          if [ -n "${{ github.event.inputs.edicao }}" ]; then
+            ARGS="--edicao ${{ github.event.inputs.edicao }}"
+          fi
+          python main.py $ARGS
+
+      - name: Upload relatorios (artifact)
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: relatorios-${{ github.run_number }}
+          path: data/reports/
+          retention-days: 30
+
+      - name: Publicar reports na branch dados
+        if: success()
+        run: |
+          # Configura git
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Fetch branch dados
+          git fetch origin dados
+
+          # Copia reports para area temporaria
+          mkdir -p /tmp/reports
+          cp data/reports/*_dados.json /tmp/reports/ 2>/dev/null || true
+          cp data/reports/*.md /tmp/reports/ 2>/dev/null || true
+
+          # Gera hashes dos PDFs
+          python -c "
+          import json, hashlib
+          from pathlib import Path
+          hashes = {}
+          for pdf in Path('data/pdfs').glob('*.pdf'):
+              h = hashlib.sha256(pdf.read_bytes()).hexdigest()
+              hashes[pdf.name] = {'sha256': h, 'tamanho': pdf.stat().st_size}
+          Path('/tmp/hashes.json').write_text(json.dumps(hashes, indent=2))
+          print(f'{len(hashes)} PDFs com hash')
+          "
+
+          # Checkout branch dados
+          git checkout dados
+
+          # Copia reports para ilhabela/reports/
+          mkdir -p ilhabela/reports
+          cp /tmp/reports/* ilhabela/reports/ 2>/dev/null || true
+
+          # Copia hashes
+          cp /tmp/hashes.json ilhabela/hashes.json 2>/dev/null || true
+
+          # Atualiza meta.json
+          python -c "
+          import json
+          from pathlib import Path
+          meta_path = Path('ilhabela/meta.json')
+          meta = json.loads(meta_path.read_text())
+          meta['total_reports'] = len(list(Path('ilhabela/reports').glob('*_dados.json')))
+          meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False))
+          print(f'meta.json atualizado: {meta[\"total_reports\"]} reports')
+          "
+
+          # Commit e push
+          git add ilhabela/
+          git diff --cached --quiet || git commit -m "dados: reports Ilhabela $(date +%Y-%m-%d)"
+          git push origin dados
+
+          # Volta para main
+          git checkout main

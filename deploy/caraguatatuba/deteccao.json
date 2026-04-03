@@ -1,0 +1,36 @@
+{
+  "municipio": "caraguatatuba",
+  "uf": "SP",
+  "base_url": "http://www.caraguatatuba.sp.gov.br/pmc",
+  "diario_oficial": "https://www.caraguatatuba.sp.gov.br/pmc/category/diario-oficial/",
+  "tipo_estrutura": "listagem_html",
+  "url_listagem": "https://www.caraguatatuba.sp.gov.br/pmc/category/diario-oficial/",
+  "url_api": null,
+  "url_pdf_exemplo": "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1656.pdf",
+  "plataforma": null,
+  "paginacao": "path_param",
+  "param_paginacao": "/page/",
+  "padrao_pdf_url": "Edital_1656*.pdf",
+  "viewer_tipo": null,
+  "links_encontrados": [
+    {
+      "url": "https://www.caraguatatuba.sp.gov.br/pmc/category/diario-oficial/",
+      "texto": "diário oficial",
+      "match": "diário oficial"
+    }
+  ],
+  "pdfs_encontrados": [
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1656.pdf",
+    "http://www.caraguatatuba.sp.gov.br/uploads/2025/08/Edital_1656.pdf",
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/07/Edital_1649-Extra.pdf",
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1657.pdf",
+    "http://www.caraguatatuba.sp.gov.br/uploads/2025/08/Edital_1655.pdf",
+    "http://www.caraguatatuba.sp.gov.br/uploads/2025/08/Edital_1654.pdf",
+    "http://www.caraguatatuba.sp.gov.br/uploads/2025/07/Edital_1651.pdf",
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1653.pdf",
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1652.pdf",
+    "https://www.caraguatatuba.sp.gov.br/pmc/wp-content/uploads/2025/08/Edital_1655.pdf"
+  ],
+  "erros": [],
+  "confianca": 75
+}

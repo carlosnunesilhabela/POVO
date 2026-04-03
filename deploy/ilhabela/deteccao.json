@@ -1,0 +1,9 @@
+{
+  "municipio": "ilhabela",
+  "uf": "SP",
+  "base_url": "https://www.ilhabela.sp.gov.br",
+  "diario_oficial": "https://www.ilhabela.sp.gov.br/portal/diario-oficial",
+  "tipo_estrutura": "api_dados_abertos",
+  "url_listagem": "https://www.ilhabela.sp.gov.br/portal/dados-abertos/diario-oficial",
+  "confianca": 100
+}

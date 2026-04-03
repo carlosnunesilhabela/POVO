@@ -1,0 +1,148 @@
+P.O.V.O. — Painel de Observacao e Visibilidade Oficial
+Copyright (c) 2026 Estevao Romane. Todos os direitos reservados sob AGPL-3.0.
+
+================================================================================
+  PORTUGUES
+================================================================================
+
+O P.O.V.O. e distribuido sob a GNU Affero General Public License v3.0
+(AGPL-3.0).
+
+  O que voce PODE fazer:
+
+  - Baixar, instalar e usar o P.O.V.O. livremente para uso pessoal e cidadao
+  - Estudar o codigo — todo o funcionamento e auditavel e transparente
+  - Modificar o codigo para adaptar ao seu municipio ou necessidade
+  - Distribuir copias modificadas ou nao modificadas
+  - Rodar o P.O.V.O. como servico para outros usuarios
+
+  Se voce distribuir ou rodar como servico, DEVE:
+
+  - Manter esta licenca e os creditos do projeto
+  - Disponibilizar o codigo-fonte completo, incluindo qualquer modificacao
+  - Isso inclui instancias web: qualquer usuario tem direito a ver o codigo
+
+  Voce NAO PODE:
+
+  - Fechar o codigo e vender o P.O.V.O. como produto proprietario
+  - Remover os creditos do projeto ou da licenca
+  - Usar o nome P.O.V.O. para endossar produtos derivados sem autorizacao
+
+  Uso comercial:
+
+  A AGPL-3.0 permite uso comercial, desde que as obrigacoes acima sejam
+  respeitadas. Se voce deseja usar o P.O.V.O. como base para um produto
+  proprietario, integrar em um servico sem abrir o codigo das suas
+  modificacoes, ou obter uma licenca comercial com condicoes diferentes,
+  entre em contato para discutir uma licenca comercial separada.
+
+  Instancia hospedada:
+
+  Uma instancia hospedada do P.O.V.O. esta disponivel com contribuicao livre
+  por faixa de renda. Os custos de operacao (servidor, API de IA, manutencao)
+  sao cobertos pelas contribuicoes dos usuarios. Ninguem e impedido de usar
+  por falta de recursos.
+
+  Termos adicionais (permitidos pela Secao 7 da AGPL-3.0):
+
+  1. Atribuicao: versoes modificadas devem manter o nome "P.O.V.O." ou
+     indicar claramente que sao derivadas do P.O.V.O.
+
+  2. Uso etico: este software foi projetado para transparencia civica e
+     interesse publico. Uso para propaganda eleitoral, difamacao ou
+     manipulacao da opiniao publica e contrario ao espirito deste projeto.
+
+  Aviso legal:
+
+  Este software e fornecido "como esta" (as-is), sem garantia de qualquer
+  tipo, expressa ou implicita. O P.O.V.O. NAO e uma ferramenta juridica,
+  de auditoria ou de investigacao. O conteudo gerado por inteligencia
+  artificial pode conter erros, omissoes ou imprecisoes. O usuario assume
+  total responsabilidade pelo uso das informacoes obtidas. Sempre consulte
+  os documentos originais nas fontes oficiais.
+
+
+================================================================================
+  ENGLISH
+================================================================================
+
+P.O.V.O. is distributed under the GNU Affero General Public License v3.0
+(AGPL-3.0).
+
+  What you CAN do:
+
+  - Download, install, and use P.O.V.O. freely for personal and civic use
+  - Study the code — the entire system is auditable and transparent
+  - Modify the code to adapt to your municipality or needs
+  - Distribute modified or unmodified copies
+  - Run P.O.V.O. as a service for other users
+
+  If you distribute or run as a service, you MUST:
+
+  - Keep this license and project credits intact
+  - Make the complete source code available, including any modifications
+  - This includes web instances: any user has the right to see the code
+
+  You CANNOT:
+
+  - Close the code and sell P.O.V.O. as a proprietary product
+  - Remove project or license credits
+  - Use the P.O.V.O. name to endorse derivative products without authorization
+
+  Commercial use:
+
+  AGPL-3.0 permits commercial use, provided the obligations above are met.
+  If you wish to use P.O.V.O. as the basis for a proprietary product,
+  integrate it into a service without opening your modifications, or obtain
+  a commercial license with different terms, get in touch to discuss a
+  separate commercial license.
+
+  Hosted instance:
+
+  A hosted instance of P.O.V.O. is available with voluntary contributions
+  based on income bracket. Operating costs (server, AI API, maintenance)
+  are covered by user contributions. No one is prevented from using it
+  due to lack of resources.
+
+  Additional terms (permitted under Section 7 of AGPL-3.0):
+
+  1. Attribution: modified versions must retain the name "P.O.V.O." or clearly
+     state they are derived from P.O.V.O.
+
+  2. Ethical use: this software was designed for civic transparency and public
+     interest. Use for electoral propaganda, defamation, or manipulation of
+     public opinion is contrary to the spirit of this project.
+
+  Disclaimer:
+
+  This software is provided "as-is", without warranty of any kind, express
+  or implied. P.O.V.O. is NOT a legal, audit, or investigation tool.
+  AI-generated content may contain errors, omissions, or inaccuracies.
+  The user assumes all responsibility for the use of information obtained.
+  Always check the original documents at official sources.
+
+  Full AGPL-3.0 text: https://www.gnu.org/licenses/agpl-3.0.txt
+
+
+================================================================================
+
+  ██████╗ ██████╗  █████╗ ███████╗██╗██╗
+  ██╔══██╗██╔══██╗██╔══██╗██╔════╝██║██║
+  ██████╔╝██████╔╝███████║███████╗██║██║
+  ██╔══██╗██╔══██╗██╔══██║╚════██║██║██║
+  ██████╔╝██║  ██║██║  ██║███████║██║███████╗
+  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝╚══════╝
+
+  Este projeto surgiu emanado do amor que sentimos por nossa terra
+  e pelo cuidado que ela grita.
+
+  This project was born from the love we feel for our land
+  and the care it cries out for.
+
+  Ilhabela, SP — BRASIL
+
+  TODO PODER AO POVO. / ALL POWER TO THE PEOPLE.
+
+  Software livre — AGPL-3.0 / Free software — AGPL-3.0
+  Ninguem e impedido de usar por falta de recursos.
+  No one is prevented from using it due to lack of resources.

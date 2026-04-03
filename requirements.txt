@@ -1,0 +1,31 @@
+# P.O.V.O. — Painel de Observacao e Visibilidade Oficial
+# Requer Python >= 3.12
+
+# HTTP e scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Navegador automatizado (site da Câmara bloqueia requests diretos)
+playwright>=1.40.0
+
+# Extração de PDF
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# OCR local (opcional — reduz custo ao evitar Claude Vision em PDFs escaneados)
+# Requer Tesseract instalado no sistema: https://github.com/tesseract-ocr/tesseract
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# API Anthropic (Claude Sonnet)
+anthropic>=0.40.0
+
+# Geração de PDF (relatórios sob demanda)
+reportlab>=4.0.0
+
+# Interface web
+flask>=3.0.0
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
